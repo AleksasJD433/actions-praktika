@@ -1,0 +1,8 @@
+name: Info
+on: push
+
+jobs:
+  darbas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$(whoami) $(pwd) $(ls -la)"
