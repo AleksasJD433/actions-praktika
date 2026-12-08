@@ -1,0 +1,12 @@
+name: ci patikra
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiusti repozitorija
+        uses: actions/checkout@v6
+      - name: Patikrinti sveikinimo skripta
+        run: ./pavyzdziai/sveikas-testas.sh
+        working-directory: failai
