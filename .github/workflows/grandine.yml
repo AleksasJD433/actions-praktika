@@ -1,0 +1,15 @@
+name: grandine
+on: push
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+      - run: echo "testai"
+  surinkimas:
+    needs: [testai]
+    runs-on: ubuntu-latest
+      - run: echo "surinkimas"
+  diegimas:
+    needs: [surinkimas]
+    runs-on: ubuntu-latest
+      - run: echo "Diegimas"
