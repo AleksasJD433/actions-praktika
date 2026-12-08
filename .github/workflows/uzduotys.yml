@@ -7,10 +7,10 @@ jobs:
     steps:
       - run: echo "Task 1"
   task2:
-    steps:
     runs-on: ubuntu-latest
+    steps:
       - run: echo "Task 2"; exit 1
   task3:
-    steps:
     runs-on: ubuntu-latest
+    steps:
       - run: echo "Task 3"
