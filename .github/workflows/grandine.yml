@@ -8,7 +8,7 @@ jobs:
   surinkimas:
     needs: [testai]
     runs-on: ubuntu-latest
-      - run: echo "surinkimas"
+      - run: echo "surinkimas"; exit 1
   diegimas:
     needs: [surinkimas]
     runs-on: ubuntu-latest
