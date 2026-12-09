@@ -9,12 +9,13 @@ jobs:
         uses: actions/checkout@v6
       - name: Paleisti prekiu skripta
         run: ./prekes/prekes.sh
+        working-directory: failai
       - name: Paleisti prekes-testas skripta
         run: ./prekes/prekes-testas.sh
         working-directory: failai
       - name: Paleisti vaisiu skripta
         run: ./vaisiai/vaisiai.sh
+        working-directory: failai
       - name: Paleisti vaisiai-testas skripta
         run: ./vaisiai/vaisiai-testas.sh
         working-directory: failai
-
