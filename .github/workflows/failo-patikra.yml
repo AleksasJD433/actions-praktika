@@ -1,0 +1,12 @@
+name: failo-patikra
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiusti repozitorija
+        uses: actions/checkout@v6
+      - name: Paleisti failo-patikra-testas skripta
+        run: ./failo-patikra-testas.sh
+        working-directory: failai
