@@ -8,8 +8,8 @@ jobs:
       - name: Parsisiusti repozitorija
         uses: actions/checkout@v6
       - name: Paleisti prekes-testas skripta
-        run: ./prekes/prekes-testas.sh
-        working-directory: failai
+        run: ./prekes-testas.sh
+        working-directory: failai/prekes
       - name: Paleisti vaisiai-testas skripta
-        run: ./vaisiai/vaisiai-testas.sh
-        working-directory: failai
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
