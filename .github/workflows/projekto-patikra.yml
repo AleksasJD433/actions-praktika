@@ -1,0 +1,12 @@
+name: projekto-patikra
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiusti repozitorija
+        uses: actions/checkout@v6
+      - name: Paleisti projekto-patikra-testas skripta
+        run: ./projekto-patikra-testas.sh
+        working-directory: failai
