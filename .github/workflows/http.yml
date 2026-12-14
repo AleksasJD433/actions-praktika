@@ -1,5 +1,8 @@
 name: HTTP statuso patikra
-on: push
+on:
+  push:
+  pull_request:
+
 jobs:
   testas:
     runs-on: ubuntu-latest
