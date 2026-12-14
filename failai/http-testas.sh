@@ -5,7 +5,7 @@ PAVYKO=0
 KLAIDA=0
 
 #KAI STATUSAS TEISINGAS
-./http.sh 200 >/dev/null | KODAS=$?
+./http.sh 200 >/dev/null || KODAS=$?
 
 if [[ $KODAS -eq 0 ]]; then
 	echo "200 patikra pavyko"
@@ -16,7 +16,7 @@ else
 	exit 1
 fi
 #KAI NEVEIKIA
-./http.sh 500 | KODAS=$?
+./http.sh 500 >/dev/null || KODAS=$?
 
 if [[ $KODAS -ne 1 ]]; then
         echo "500 patikra pavyko"
