@@ -7,5 +7,5 @@ if [ $# -eq 0 ]; then
 fi
 
 for preke in "$@"; do
-	echo "Preke: $preke."
+	echo "Produktas: $preke."
 done
