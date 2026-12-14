@@ -4,6 +4,7 @@ jobs:
   testas:
     runs-on: ubuntu-latest
     steps:
+      - name: http testas
       - uses: actions/checkout@v6
         run: ./http-testas.sh
         working-directory: failai
