@@ -7,7 +7,7 @@ FAIL=0
 OUT=$("$s" Knyga Puodelis)
 KODAS=$?
 
-if [ "$OUT" == $'Preke: Knyga.\nPreke: Puodelis.' ] && [ $KODAS -eq 0 ]; then
+if [ "$OUT" == $'Produktas: Knyga.\nProduktas: Puodelis.' ] && [ $KODAS -eq 0 ]; then
 	 echo "✅ Dvi prekes"
 	 PASS=$((PASS + 1))
 	else
