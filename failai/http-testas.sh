@@ -18,7 +18,7 @@ fi
 #KAI NEVEIKIA
 ./http.sh 500 >/dev/null || KODAS=$?
 
-if [[ $KODAS -ne 1 ]]; then
+if [[ $KODAS -eq 1 ]]; then
         echo "500 patikra pavyko"
         PAVYKO=$((PAVYKO + 1))
 else
