@@ -5,7 +5,7 @@ FAIL=0
 
 OUT=$("$s" Obuolys Burokas)
 KODAS=$?
-if [ "$OUT" == $'Vaisius: Obuolys\nVaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
+if [ "$OUT" == $'Pasirinktas vaisius: Obuolys\nPasirinktas vaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
          echo "✅ Dvi prekes"
          PASS=$((PASS + 1))
 	 exit 0
