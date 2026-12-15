@@ -8,9 +8,11 @@ KODAS=$?
 if [ "$OUT" == $'Vaisius: Obuolys\nVaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
          echo "✅ Dvi prekes"
          PASS=$((PASS + 1))
+	 exit 0
         else
          echo "❌ isvestis nesutapo"
          FAIL=$((FAIL + 1))
+	 exit 1
 fi
 
 #Pabaiga
